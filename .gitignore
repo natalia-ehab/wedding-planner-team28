@@ -1,2 +1,21 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# ZIP files
 *.zip
+
+# Generated deployment files
+deployment/lambda/vendor-budget/
+deployment/lambda/response.json
+deployment/lambda/payment-reminder/
+deployment/lambda/reminder-env.json
+deployment/lambda/reminder-response.json
+
+deployment/lambda/auth/environment.json
+deployment/lambda/tasks/environment.json

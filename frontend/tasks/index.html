@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Planner - Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Task Management</h1>
+    <p>Plan, organize, and track your wedding tasks</p>
+</header>
+
+<main class="container">
+
+    <section class="card" id="loginSection">
+        <h2>Couple Login</h2>
+        <form id="loginForm">
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+        <p id="loginMessage"></p>
+    </section>
+
+    <section class="card hidden" id="taskSection">
+        <div class="section-heading">
+            <h2>Wedding Tasks</h2>
+            <button type="button" id="logoutButton">Logout</button>
+        </div>
+
+        <label for="weddingId">Wedding ID</label>
+        <div class="inline-form">
+            <input type="number" id="weddingId" min="1" placeholder="Enter wedding ID">
+            <button type="button" id="loadTasksButton">Load Tasks</button>
+        </div>
+
+        <p id="message"></p>
+
+        <section class="task-form-section">
+            <h2 id="formTitle">Add New Task</h2>
+
+            <form id="taskForm">
+                <label for="taskTitle">Task Title *</label>
+                <input type="text" id="taskTitle" maxlength="150" required>
+
+                <label for="taskDescription">Description</label>
+                <textarea id="taskDescription" rows="3"></textarea>
+
+                <label for="taskCategory">Category</label>
+                <input type="text" id="taskCategory" maxlength="100">
+
+                <label for="taskPriority">Priority</label>
+                <select id="taskPriority">
+                    <option value="">Select priority</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <label for="taskDueDate">Due Date *</label>
+                <input type="date" id="taskDueDate" required>
+
+                <label for="taskAssignedTo">Assigned User ID</label>
+                <input type="number" id="taskAssignedTo" min="1">
+
+                <button type="submit" id="saveTaskButton">Add Task</button>
+                <button type="button" id="cancelEditButton" class="secondary hidden">Cancel Edit</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Manage Tasks</h2>
+
+            <div class="inline-form">
+                <input type="text" id="searchInput" placeholder="Search tasks...">
+                <button type="button" id="searchButton">Search</button>
+                <button type="button" id="showAllButton" class="secondary">Show All</button>
+                <button type="button" id="overdueButton" class="secondary">Overdue</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Priority</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tasksTableBody">
+                        <tr><td colspan="6">Load a wedding to view its tasks.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card timeline-section">
+            <h2>Wedding Timeline</h2>
+            <button type="button" id="timelineButton">View Timeline</button>
+            <div id="timeline"></div>
+        </section>
+
+        <section class="card">
+            <h2>Default Checklist</h2>
+            <p>Generate suggested tasks for your wedding.</p>
+            <button type="button" id="generateChecklistButton">Generate Checklist</button>
+        </section>
+    </section>
+
+</main>
+
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

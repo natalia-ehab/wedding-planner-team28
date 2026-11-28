@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Planner Dashboard</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f5f7;
+            color: #333;
+        }
+        header {
+            background: #7b4665;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+        main {
+            max-width: 1000px;
+            margin: 45px auto;
+            padding: 20px;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+        .service {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 12px #00000012;
+        }
+        .service h2 { color: #7b4665; }
+        .service a {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 12px 22px;
+            background: #7b4665;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        .service a:hover { background: #60354f; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Wedding Planner</h1>
+        <p>Manage your wedding plans in one place</p>
+    </header>
+
+    <main>
+        <h2>Welcome to Your Dashboard</h2>
+        <p>Choose a service to continue:</p>
+
+        <div class="services">
+            <section class="service">
+                <h2>Vendor & Budget</h2>
+                <p>Manage vendors, budgets, and payments.</p>
+                <a href="vendors/index.html">Open Service</a>
+            </section>
+
+            <section class="service">
+                <h2>Guest Management</h2>
+                <p>Manage your wedding guests and RSVPs.</p>
+                <a href="guests/index.html">Open Service</a>
+            </section>
+
+            <section class="service">
+                <h2>Task & Timeline</h2>
+                <p>Organize and track your wedding tasks.</p>
+                <a href="tasks/index.html">Open Service</a>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
