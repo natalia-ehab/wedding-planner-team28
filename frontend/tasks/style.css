@@ -1,0 +1,210 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf7f4;
+    color: #333;
+}
+
+header {
+    background-color: #98675d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #e5d8d1;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #634842;
+    margin-top: 0;
+}
+
+form {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #98675d;
+}
+
+button {
+    background-color: #98675d;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #80554d;
+}
+
+.secondary {
+    background-color: #806d66;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.section-heading,
+.inline-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.section-heading {
+    justify-content: space-between;
+}
+
+.inline-form {
+    margin: 15px 0;
+}
+
+.inline-form input {
+    flex: 1;
+    min-width: 150px;
+}
+
+.task-form-section {
+    border-top: 1px solid #e5d8d1;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f4eeea;
+    color: #634842;
+}
+
+td button {
+    margin: 3px;
+}
+
+.success {
+    color: #15803d;
+}
+
+.error {
+    color: #b91c1c;
+}
+
+.warning {
+    color: #b7791f;
+}
+
+.status-not-started {
+    color: #b7791f;
+}
+
+.status-in-progress {
+    color: #2563eb;
+}
+
+.status-completed {
+    color: #15803d;
+}
+
+.overdue {
+    color: #b91c1c;
+    font-weight: bold;
+}
+
+.timeline-section {
+    margin-top: 20px;
+}
+
+.timeline-item {
+    padding: 12px;
+    border-left: 3px solid #98675d;
+    margin: 12px 0;
+    background-color: #faf7f4;
+}
+
+#message,
+#loginMessage {
+    font-size: 14px;
+}
+
+@media (max-width: 760px) {
+    .container {
+        padding: 0 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .inline-form {
+        align-items: stretch;
+    }
+
+    .inline-form button {
+        flex: 1;
+    }
+}

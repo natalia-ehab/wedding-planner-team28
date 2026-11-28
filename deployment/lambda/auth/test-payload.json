@@ -1,0 +1,1 @@
+{"path":"/register","body":"{\"email\":\"cloudtest-20261128@example.com\",\"name\":\"Test User\",\"password\":\"TestPass123!\",\"role\":\"couple\"}","httpMethod":"POST"}

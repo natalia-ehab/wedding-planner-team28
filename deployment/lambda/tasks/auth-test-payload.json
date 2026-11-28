@@ -1,0 +1,10 @@
+{
+    "path":  "/tasks",
+    "queryStringParameters":  {
+                                  "weddingId":  "2"
+                              },
+    "headers":  {
+                    "Authorization":  "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoyLCJyb2xlIjoiY291cGxlIiwiaWF0IjoxNzk1ODIyOTc1LCJleHAiOjE3OTU5MDkzNzV9.rvhJNR6LFHAxtK_PhGHyQEaZqQCxWeyff08Zh10mR48"
+                },
+    "httpMethod":  "GET"
+}

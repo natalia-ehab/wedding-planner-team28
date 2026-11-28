@@ -16,3 +16,6 @@ deployment/lambda/response.json
 deployment/lambda/payment-reminder/
 deployment/lambda/reminder-env.json
 deployment/lambda/reminder-response.json
+
+deployment/lambda/auth/environment.json
+deployment/lambda/tasks/environment.json

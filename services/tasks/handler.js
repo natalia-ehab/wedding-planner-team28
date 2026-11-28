@@ -137,8 +137,16 @@ async function checkWeddingOwnership(weddingId, userId) {
 exports.handler = async (event) => {
     try {
         const method = event.httpMethod;
+        // Handle CORS preflight requests
+        if (method === "OPTIONS") {
+            return response(200, {
+                message: "CORS preflight successful"
+            });
+        }
         const path = event.path || "";
-        const taskId = event.pathParameters?.taskId;
+        const proxyPath = event.pathParameters?.proxy || "";
+        const taskId = event.pathParameters?.taskId ||
+        (/^\d+$/.test(proxyPath) ? proxyPath : undefined);
 
         // Authenticate every incoming request
         const authResult = authenticate(event);
@@ -563,7 +571,9 @@ function response(statusCode, body) {
         statusCode,
         headers: {
             "Content-Type": "application/json",
-            "Access-Control-Allow-Origin": "*"
+            "Access-Control-Allow-Origin": "*",
+            "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+            "Access-Control-Allow-Headers": "Content-Type, Authorization"
         },
         body: JSON.stringify(body)
     };
